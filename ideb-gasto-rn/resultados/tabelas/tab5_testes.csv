@@ -1,0 +1,8 @@
+modelo,teste,estatistica,gl,p
+M1,t de beta1 (H0: beta1 = 0),-0.9822,166,0.3274
+M1,"F global (regressores, sem EF)",78.5647,6; 166,0.0
+M2,t de beta1 (H0: beta1 = 0),-0.0963,166,0.9234
+M2,"F global (regressores, sem EF)",60.6223,9; 166,0.0
+M3,t de beta1 (H0: beta1 = 0),1.7684,166,0.0788
+M3,"F global (regressores, sem EF)",48.5854,8; 166,0.0
+M3,F dos efeitos fixos de município,13.7808,166; 684,0.0

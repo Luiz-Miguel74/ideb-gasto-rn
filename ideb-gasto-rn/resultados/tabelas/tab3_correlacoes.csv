@@ -1,0 +1,11 @@
+var1,var2,r,p
+ideb,lngasto,0.081,0.0175
+ideb,lnpib,0.1175,0.0006
+ideb,inse_2023,0.3978,0.0
+ideb,afd_ai_g1,0.2589,0.0
+lngasto,lnpib,0.1199,0.0004
+lngasto,inse_2023,-0.0908,0.0077
+lngasto,afd_ai_g1,0.0239,0.4845
+lnpib,inse_2023,0.0941,0.0058
+lnpib,afd_ai_g1,0.0923,0.0068
+inse_2023,afd_ai_g1,0.1126,0.0009

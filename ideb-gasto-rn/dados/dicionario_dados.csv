@@ -1,0 +1,23 @@
+variavel,descricao,unidade,fonte,arquivo
+cod_ibge,Código do município no IBGE (7 dígitos),código,IBGE,painel e amostra
+municipio,Nome do município,texto,Inep,painel e amostra
+ano,Edição do IDEB (2013 2015 2017 2019 2021 2023),ano,Inep,painel e amostra
+ideb,IDEB observado dos anos iniciais do ensino fundamental na rede municipal,índice de 0 a 10,Inep - divulgação do IDEB por município (2025),painel e amostra
+nota,Nota média padronizada do Saeb (N) que compõe o IDEB,índice de 0 a 10,Inep - divulgação do IDEB por município (2025),painel e amostra
+rend,Indicador de rendimento (P) que compõe o IDEB,proporção de 0 a 1,Inep - divulgação do IDEB por município (2025),painel e amostra
+desp_ef_liquidada,Despesa liquidada na subfunção 12.361 - Ensino Fundamental (Contas Anuais - DCA Anexo I-E),R$ correntes,STN - Finbra/Siconfi,painel e amostra
+pib_mil,Produto Interno Bruto do município a preços correntes,mil R$ correntes,IBGE - PIB dos Municípios (Sidra 5938 v37),painel e amostra
+pop,População residente: interpolação geométrica entre os Censos 2010 e 2022; em 2023 entre o Censo 2022 e a estimativa de 2024,habitantes,IBGE (Sidra 202 4709 e 6579),painel e amostra
+defl,Fator de correção para reais de 2023 pelo IPCA acumulado de dezembro a dezembro,fator,IBGE - IPCA,painel e amostra
+pibpc_r2023,PIB per capita em reais de 2023 (pib_mil x 1000 / pop x defl),R$ de 2023,cálculo próprio,painel e amostra
+desp_ef_r2023,Despesa liquidada em ensino fundamental em reais de 2023,R$ de 2023,cálculo próprio,painel e amostra
+mat_ai_mun,Matrículas da rede municipal nos anos iniciais do ensino fundamental regular,matrículas,Inep - Sinopse Estatística do Censo Escolar (tabela 1.14),painel e amostra
+mat_af_mun,Matrículas da rede municipal nos anos finais do ensino fundamental regular,matrículas,Inep - Sinopse Estatística do Censo Escolar (tabela 1.14),painel e amostra
+mat_ef_mun,Matrículas da rede municipal no ensino fundamental (anos iniciais + anos finais),matrículas,cálculo próprio,painel e amostra
+afd_ai_g1,Percentual de docentes dos anos iniciais da rede municipal no grupo 1 do Indicador de Adequação da Formação Docente,%,Inep - AFD (FUN_AI_CAT_1),painel e amostra
+inse_2023,Média do Indicador de Nível Socioeconômico dos alunos da rede municipal em 2023 (localização total),índice,Inep - INSE 2023,painel e amostra
+gasto_aluno_r2023,Gasto por aluno: desp_ef_r2023 / mat_ef_mun,R$ de 2023 por aluno ao ano,cálculo próprio,painel e amostra
+med_ano,Mediana estadual do gasto por aluno na edição (critério de plausibilidade),R$ de 2023,cálculo próprio,amostra
+implaus,Indica gasto por aluno inferior a 25% da mediana estadual do ano (excluído),verdadeiro/falso,cálculo próprio,amostra
+lngasto,Logaritmo natural do gasto por aluno,ln(R$ de 2023),cálculo próprio,amostra
+lnpib,Logaritmo natural do PIB per capita,ln(R$ de 2023),cálculo próprio,amostra
